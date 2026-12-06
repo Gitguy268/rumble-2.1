@@ -1,0 +1,8 @@
+torch==2.9.1
+transformers==5.25.0
+peft==0.22.0
+soundfile
+scipy
+librosa
+pyarrow
+rapidfuzz

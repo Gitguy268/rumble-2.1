@@ -1,0 +1,36 @@
+{
+  "language": "Welsh",
+  "base": "Reson8/Rumble-2-Flash",
+  "revision": "95bd5f9133a2398e5e48a98c089fe48e122bde97",
+  "dataset": "google/fleurs",
+  "data_revision": "168de341b3db6859a9bac1c50a2ef5e3b47647e0",
+  "train_utterances": 3427,
+  "validation": [
+    {
+      "utterances": 72,
+      "errors": 619,
+      "words": 1699,
+      "wer_pct": 36.433195997645676
+    },
+    {
+      "utterances": 72,
+      "errors": 605,
+      "words": 1699,
+      "wer_pct": 35.60918187168923
+    }
+  ],
+  "selected_epoch": 2,
+  "test_baseline": {
+    "utterances": 1021,
+    "errors": 11059,
+    "words": 24762,
+    "wer_pct": 44.66117438009854
+  },
+  "test_candidate": {
+    "utterances": 1021,
+    "errors": 9420,
+    "words": 24762,
+    "wer_pct": 38.042161376302396
+  },
+  "passed": true
+}

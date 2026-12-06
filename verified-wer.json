@@ -1,0 +1,118 @@
+{
+  "cy_gb": {
+    "language": "Welsh",
+    "base": "Reson8/Rumble-2-Flash",
+    "revision": "95bd5f9133a2398e5e48a98c089fe48e122bde97",
+    "dataset": "google/fleurs",
+    "data_revision": "168de341b3db6859a9bac1c50a2ef5e3b47647e0",
+    "train_utterances": 3427,
+    "validation": [
+      {
+        "utterances": 72,
+        "errors": 619,
+        "words": 1699,
+        "wer_pct": 36.433195997645676
+      },
+      {
+        "utterances": 72,
+        "errors": 605,
+        "words": 1699,
+        "wer_pct": 35.60918187168923
+      }
+    ],
+    "selected_epoch": 2,
+    "test_baseline": {
+      "utterances": 1021,
+      "errors": 11059,
+      "words": 24762,
+      "wer_pct": 44.66117438009854
+    },
+    "test_candidate": {
+      "utterances": 1021,
+      "errors": 9420,
+      "words": 24762,
+      "wer_pct": 38.042161376302396
+    },
+    "passed": true,
+    "paired_delta_95pct_interval_points": [
+      -7.769484889269546,
+      -5.460873739798368
+    ],
+    "adapter_sha256": "fb2a6ca2389e0e9fad83dd048714b35d92e8cb3b17d61bc08ae302b8926444f5",
+    "distinct_reference_texts": 350
+  },
+  "sw_ke": {
+    "language": "Swahili",
+    "base": "Reson8/Rumble-2-Flash",
+    "revision": "95bd5f9133a2398e5e48a98c089fe48e122bde97",
+    "dataset": "google/fleurs",
+    "data_revision": "168de341b3db6859a9bac1c50a2ef5e3b47647e0",
+    "train_utterances": 3070,
+    "validation": [
+      {
+        "utterances": 72,
+        "errors": 375,
+        "words": 1407,
+        "wer_pct": 26.652452025586353
+      },
+      {
+        "utterances": 72,
+        "errors": 384,
+        "words": 1407,
+        "wer_pct": 27.292110874200425
+      }
+    ],
+    "selected_epoch": 1,
+    "test_baseline": {
+      "utterances": 487,
+      "errors": 6581,
+      "words": 9993,
+      "wer_pct": 65.85609926948864
+    },
+    "test_candidate": {
+      "utterances": 487,
+      "errors": 2663,
+      "words": 9993,
+      "wer_pct": 26.64865405784049
+    },
+    "passed": true,
+    "paired_delta_95pct_interval_points": [
+      -41.004398077119774,
+      -37.36770407628628
+    ],
+    "adapter_sha256": "4d7d2d0207ff0349b6798a01cece04aeaa999993d7d99614acf90dac90d07ae9",
+    "distinct_reference_texts": 312
+  },
+  "controls": {
+    "en_us": {
+      "base": {
+        "utterances": 32,
+        "errors": 27,
+        "words": 735,
+        "wer_pct": 3.673469387755102
+      },
+      "release": {
+        "utterances": 32,
+        "errors": 27,
+        "words": 735,
+        "wer_pct": 3.673469387755102
+      },
+      "identical_transcripts": true
+    },
+    "nl_nl": {
+      "base": {
+        "utterances": 32,
+        "errors": 37,
+        "words": 756,
+        "wer_pct": 4.894179894179894
+      },
+      "release": {
+        "utterances": 32,
+        "errors": 37,
+        "words": 756,
+        "wer_pct": 4.894179894179894
+      },
+      "identical_transcripts": true
+    }
+  }
+}

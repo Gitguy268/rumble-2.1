@@ -1,0 +1,32 @@
+{
+  "en_us": {
+    "base": {
+      "utterances": 32,
+      "errors": 27,
+      "words": 735,
+      "wer_pct": 3.673469387755102
+    },
+    "release": {
+      "utterances": 32,
+      "errors": 27,
+      "words": 735,
+      "wer_pct": 3.673469387755102
+    },
+    "identical_transcripts": true
+  },
+  "nl_nl": {
+    "base": {
+      "utterances": 32,
+      "errors": 37,
+      "words": 756,
+      "wer_pct": 4.894179894179894
+    },
+    "release": {
+      "utterances": 32,
+      "errors": 37,
+      "words": 756,
+      "wer_pct": 4.894179894179894
+    },
+    "identical_transcripts": true
+  }
+}
