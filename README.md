@@ -12,6 +12,8 @@ Rumble-2-Flash speech recognition with Welsh and Swahili adapters.
 
 Rumble-2.1 uses Reson8/Rumble-2-Flash and two language-specific decoder LoRA adapters. Select Welsh or Swahili by name or ISO code. Other language selections and automatic detection use the original model. Each new route requires a passing held-out evaluation in its metrics file.
 
+Newer versions (Rumble-2.2 and 2.3) and their code are in [Gitguy268/rumble](https://github.com/Gitguy268/rumble). For Welsh, Rumble-2.3 is now the better model; for Swahili on read speech, 2.1 is still the best.
+
 ## Weights
 
 The trained weights are on [Hugging Face](https://huggingface.co/Lucasgitguy-co/Rumble-2.1), with [GGUF](https://huggingface.co/Lucasgitguy-co/Rumble-2.1-GGUF) and [MLX](https://huggingface.co/Lucasgitguy-co/Rumble-2.1-MLX) versions. To put them where the code expects them, run this from the project folder (`pip install huggingface_hub` gives you `hf`):
